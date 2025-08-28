@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+C:\Users\PC\Documents\workspace-spring-tool-suite-4-4.24.0.RELEASE\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1340744730.index
+4005953615.index
+14404852.index
+3463626477.index
+4237293782.index
+156939030.index
+1326442128.index

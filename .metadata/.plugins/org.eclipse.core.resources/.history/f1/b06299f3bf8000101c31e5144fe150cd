@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<form action="helloform" method="post">
+	<label>Nhập tên:</label>
+	<input type="text" name="ten" required="required">
+	<br/>
+	<label>Nhập họ lót</label>
+	<input type="text" name="holot" required="s">
+	<input type="submit" value="login">
+	</form>
+</body>
+</html>

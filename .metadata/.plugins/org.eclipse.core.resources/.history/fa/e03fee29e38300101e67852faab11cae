@@ -1,0 +1,14 @@
+package vn.iotstar.service.impl;
+
+import vn.iotstar.model.User;
+import vn.iotstar.service.UserDao;
+
+public class UserDaoImpl implements UserDao {
+
+	@Override
+	public User get(String username) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

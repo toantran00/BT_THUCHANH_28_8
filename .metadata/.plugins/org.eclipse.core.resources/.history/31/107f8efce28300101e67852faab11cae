@@ -1,0 +1,6 @@
+package vn.iotstar.service;
+
+public interface UserDao {
+	User get(String username);
+
+}

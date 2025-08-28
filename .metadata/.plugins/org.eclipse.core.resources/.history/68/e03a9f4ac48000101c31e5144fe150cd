@@ -1,0 +1,29 @@
+package vn.iotstar.controllers;
+
+import java.io.IOException;
+
+import jakarta.servlet.ServletException;
+import jakarta.servlet.annotation.WebInitParam;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+@WebServlet(urlPatterns = {"/check-config"},
+initParams = {
+		@WebInitParam(name="name",value="Tran Van Cong Toan"),
+		@WebInitParam(name = "email",value = "toandeptrai@gmail.com")
+})
+public class CheckConfigServlet extends HttpServlet {
+
+	/**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+	@Override
+	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+		// TODO Auto-generated method stub
+		String name = getServletConfig().getInitParameter("name");
+		String email = getServletConfig().getInitParameter("email");
+	}
+
+}

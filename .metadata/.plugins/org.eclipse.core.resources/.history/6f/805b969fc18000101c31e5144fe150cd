@@ -1,0 +1,13 @@
+package vn.iotstar.controllers;
+
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+@WebServlet(urlPatterns = {"ReadParamsAction"})
+public class ReadParamsAction extends HttpServlet {
+
+	/**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+
+}

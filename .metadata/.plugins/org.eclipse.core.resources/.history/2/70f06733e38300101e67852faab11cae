@@ -1,0 +1,21 @@
+package vn.iotstar.service.impl;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+
+import vn.iotstar.model.User;
+import vn.iotstar.service.UserDao;
+
+public class UserDaoImpl implements UserDao {
+	public Connection conn = null;
+	public PreparedStatement ps = null;
+	public ResultSet rs = null;
+
+	@Override
+	public User get(String username) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

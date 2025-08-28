@@ -1,0 +1,29 @@
+package vn.iotstar.controllers;
+
+import java.io.IOException;
+import java.io.PrintWriter;
+
+import jakarta.servlet.ServletException;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+@WebServlet(urlPatterns = {"/CheckBoxAction"})
+public class CheckBoxAction extends HttpServlet {
+
+	/**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+	@Override
+	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+		// TODO Auto-generated method stub
+		resp.setContentType("text/html");
+		PrintWriter out = resp.getWriter();
+		String title =  "Doc du lieu tu CheckBox trong Servlet";
+		String docType =
+				 "<!doctype html public \"-//w3c//dtd html 4.0 " +
+				 "transitional//en\">\n";
+	}
+
+}

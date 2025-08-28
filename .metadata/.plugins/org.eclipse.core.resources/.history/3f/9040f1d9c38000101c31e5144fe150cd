@@ -1,0 +1,18 @@
+package vn.iotstar.controllers;
+
+import jakarta.servlet.http.HttpServlet;
+@WebServlet(
+	    urlPatterns = {"/check-config"},  // URL pattern mà Servlet sẽ xử lý
+	    initParams = {
+	        @WebInitParam(name = "name", value = "Nguyễn Hữu Trung"),  // Tham số khởi tạo cho Servlet
+	        @WebInitParam(name = "email", value = "trungnh")  // Thêm một tham số khởi tạo khác
+	    }
+	)
+public class CheckConfigServlet extends HttpServlet {
+
+	/**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+
+}

@@ -1,0 +1,18 @@
+package vn.iotstar.controllers;
+
+import jakarta.servlet.annotation.WebInitParam;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+@WebServlet(urlPatterns = {"/check-config"},
+initParams = {
+		@WebInitParam(name="name",value="Tran Van Cong Toan"),
+		@WebInitParam(name = "email",value = "toandeptrai@gmail.com")
+})
+public class CheckConfigServlet extends HttpServlet {
+
+	/**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+
+}
